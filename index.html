@@ -16,24 +16,24 @@
         <div class="display" id="painel"> </div>
         <div class="buttons"> 
 
-            <button class="button l-gray"> C </button>
-            <button class="button l-gray"> % </button>
-            <button class="button l-gray"> . </button>
-            <button class="button b-orange"> / </button>
-            <button class="button dark-gray"> 7 </button>
-            <button class="button dark-gray"> 8 </button>
-            <button class="button dark-gray"> 9 </button>
-            <button class="button b-orange"> X </button>
-            <button class="button dark-gray"> 4 </button>
-            <button class="button dark-gray"> 5 </button>
-            <button class="button dark-gray"> 6 </button>
-            <button class="button b-orange"> - </button>
-            <button class="button dark-gray"> 3 </button>
-            <button class="button dark-gray"> 2 </button>
-            <button class="button dark-gray"> 1 </button>
-            <button class="button b-orange"> + </button>
-            <button class="button dark-gray-other"> 0 </button>
-            <button class="button b-orange"> = </button>
+            <button class="button l-gray" onclick="clearDisplay()"> C </button>
+            <button class="button l-gray" onclick="selectOperator('%')"> % </button>
+            <button class="button l-gray" onclick="selectOperator('.')"> . </button>
+            <button class="button b-orange" onclick="selectOperator('/')"> / </button>
+            <button class="button dark-gray" onclick="selectNumber('7')"> 7 </button>
+            <button class="button dark-gray" onclick="selectNumber('8')"> 8 </button>
+            <button class="button dark-gray" onclick="selectNumber('9')"> 9 </button>
+            <button class="button b-orange" onclick="selectOperator('*')"> x </button>
+            <button class="button dark-gray" onclick="selectNumber('4')"> 4 </button>
+            <button class="button dark-gray" onclick="selectNumber('5')"> 5 </button>
+            <button class="button dark-gray" onclick="selectNumber('6')"> 6 </button>
+            <button class="button b-orange" onclick="selectOperator('-')"> - </button>
+            <button class="button dark-gray" onclick="selectNumber('3')"> 3 </button>
+            <button class="button dark-gray" onclick="selectNumber('2')"> 2 </button>
+            <button class="button dark-gray" onclick="selectNumber('1')"> 1 </button>
+            <button class="button b-orange" onclick="selectOperator('+')"> + </button>
+            <button class="button dark-gray-other" onclick="selectNumber('0')"> 0 </button>
+            <button class="button b-orange" onclick="calculate()"> = </button>
 
         </div>
 
